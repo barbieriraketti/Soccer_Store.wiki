@@ -1,4 +1,5 @@
-# Cadastro de clientes - o sistema deve permitir o cadastro de clientes, com informações como nome, endereço, telefone e e-mail.
+# RF01 
+Cadastro de clientes - o sistema deve permitir o cadastro de clientes, com informações como nome, endereço, telefone e e-mail.
 
 RF02: Cadastro de produtos - o sistema deve permitir o cadastro de produtos, com informações como nome, descrição, preço e estoque disponível.
 
